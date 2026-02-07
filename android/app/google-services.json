@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261492837053",
+    "project_id": "productivity-assistant-5338c",
+    "storage_bucket": "productivity-assistant-5338c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261492837053:android:ad1e0da502f679fba1c5d4",
+        "android_client_info": {
+          "package_name": "com.example.quotesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2YDtEIzWSVrJzunNCaT2JUediYMrsfNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
